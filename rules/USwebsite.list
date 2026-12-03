@@ -1,5 +1,16 @@
 ##对应美国
 
+###个人域名网站
+DOMAIN-SUFFIX,funo.top
+DOMAIN-SUFFIX,vps.funo.top
+DOMAIN-SUFFIX,sms.funo.top
+DOMAIN-SUFFIX,wallos.funo.top
+DOMAIN-SUFFIX,affine.funo.top
+DOMAIN-SUFFIX,clash.funo.top
+DOMAIN-SUFFIX,ieeei.study
+DOMAIN-SUFFIX,vps.ieeei.study
+DOMAIN-SUFFIX,wallos.ieeei.study
+DOMAIN-SUFFIX,sms.ieeei.study
 ###国内论坛
 DOMAIN-SUFFIX,linux.do
 DOMAIN-SUFFIX,credit.linux.do
@@ -8,3 +19,20 @@ DOMAIN-SUFFIX,seek.li
 DOMAIN-SUFFIX,nodeimage.com
 DOMAIN-SUFFIX,deepflood.com
 
+###域名相关
+DOMAIN-SUFFIX,cloudflare.com
+DOMAIN-SUFFIX,spaceship.com
+
+# > 全球/港台影评
+DOMAIN-SUFFIX,imdb.com
+DOMAIN-SUFFIX,rottentomatoes.com
+DOMAIN-SUFFIX,metacritic.com
+DOMAIN-SUFFIX,letterboxd.com
+DOMAIN-SUFFIX,hkmovie6.com
+DOMAIN-SUFFIX,trakt.tv
+
+# > 媒体数据库 (元数据与海报)
+DOMAIN-SUFFIX,themoviedb.org
+DOMAIN-SUFFIX,tmdb.org
+DOMAIN-SUFFIX,thetvdb.com
+DOMAIN-SUFFIX,fanart.tv
