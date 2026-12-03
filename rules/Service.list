@@ -1,6 +1,8 @@
 ##对应其他区域自定义服务
 
-###收集网站
+### VPS选购网站
+
+### VPS网站
 DOMAIN-SUFFIX,dmit.io
 DOMAIN-SUFFIX,bandwagonhost.com
 DOMAIN-SUFFIX,rfchost.com
@@ -12,3 +14,7 @@ DOMAIN-SUFFIX,aethercloud.io
 DOMAIN-SUFFIX,billing.aethercloud.io
 DOMAIN-SUFFIX,iaclouds.com
 DOMAIN-SUFFIX,vps.taipei
+DOMAIN-SUFFIX,vipserver.cloud
+DOMAIN-SUFFIX,lowend.cloud
+DOMAIN-SUFFIX,eukvps.com
+DOMAIN-SUFFIX,dash.lazycat.wiki
