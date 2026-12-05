@@ -195,3 +195,6 @@ DOMAIN-SUFFIX,am.sb
 DOMAIN-SUFFIX,stream_pilipili.misakaf.org
 DOMAIN-SUFFIX,niceduck.me
 DOMAIN-SUFFIX,niceduck.lol
+
+##自建Emby
+DOMAIN-SUFFIX,jellyfin.ieeei.study
