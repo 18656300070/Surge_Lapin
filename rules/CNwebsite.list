@@ -1,8 +1,6 @@
-##国内直连Emby
-DOMAIN-SUFFIX,www.lilyemby.com
-DOMAIN-SUFFIX,cdn.lilyemby.com
-DOMAIN-SUFFIX,tx.lilyemby.com
-DOMAIN-SUFFIX,aliyun.lilyemby.com
+##Emby
+DOMAIN-SUFFIX,jellyfin.ieeei.study
+
 
 ##游戏论坛
 DOMAIN-SUFFIX,xdgame.com
