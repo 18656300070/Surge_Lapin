@@ -1,5 +1,12 @@
 #香港稳定ip运行
 
+#Redotpay
+DOMAIN-SUFFIX,redotpay.com
+DOMAIN-SUFFIX,api.redotpay.com
+DOMAIN-SUFFIX,redotpay.zendesk.com
+DOMAIN-SUFFIX,zendesk.com
+DOMAIN-KEYWORD,redotpay
+
 #动漫网站
 DOMAIN-SUFFIX,bgm.tv
 DOMAIN-SUFFIX,api.bgm.tv
@@ -8,13 +15,6 @@ DOMAIN-SUFFIX,api.bangumi.tv
 DOMAIN-SUFFIX,lain.bangumi.tv
 DOMAIN-SUFFIX,sentry.aniopara.com
 DOMAIN-SUFFIX,bangumi.moe
-
-#银行服务
-DOMAIN-SUFFIX,redotpay.com
-DOMAIN-SUFFIX,api.redotpay.com
-DOMAIN-SUFFIX,redotpay.zendesk.com
-DOMAIN-SUFFIX,zendesk.com
-DOMAIN-KEYWORD,redotpay
 
 ###Deepl翻译
 DOMAIN-SUFFIX,w.deepl.com
