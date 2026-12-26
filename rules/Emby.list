@@ -1,8 +1,12 @@
 ##自建Emby & WebDav
-DOMAIN-SUFFIX,jellyfin.ieeei.study
-DOMAIN-SUFFIX,dav.pikpak.ai
+DOMAIN-SUFFIX,emby.funo.top
 
-#更新
+##26.12.26更新
+DOMAIN-SUFFIX,embygo.hxdemby.com
+DOMAIN-SUFFIX,y9jolz0eu88xd4bx.gaydnow.com
+DOMAIN-SUFFIX,emby.aurx.top
+DOMAIN-SUFFIX,ccemby.eu.org
+DOMAIN-SUFFIX,yuchu.tv
 DOMAIN-SUFFIX,watch.vegatela.com
 DOMAIN-SUFFIX,emby.guanlan.org
 DOMAIN-SUFFIX,lanmusic.guanlan.org
