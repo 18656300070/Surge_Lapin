@@ -48,7 +48,6 @@ DOMAIN-SUFFIX,link00.okemby.org
 DOMAIN-SUFFIX,link01.okemby.org
 
 #26.01.16
-IP-CIDR,193.123.232.141,no-resolve
 DOMAIN-SUFFIX,cflocal.xxlb.net
 DOMAIN-SUFFIX,lt1.carryz.net
 DOMAIN-SUFFIX,default.cdn.bgp.yt
@@ -150,8 +149,6 @@ DOMAIN-SUFFIX,shuipo.lol
 DOMAIN-SUFFIX,dicarerhome.com
 DOMAIN-SUFFIX,emby77.cf
 DOMAIN-SUFFIX,embyplus.org
-IP-CIDR,188.172.228.49/32
-IP-CIDR,202.61.255.248/32
 DOMAIN-SUFFIX,embytv.cf
 DOMAIN-SUFFIX,zox.show
 DOMAIN-SUFFIX,acemby.org
@@ -207,6 +204,5 @@ DOMAIN-SUFFIX,emby.at
 DOMAIN-SUFFIX,ycxdy.top
 DOMAIN-SUFFIX,reddust.link
 DOMAIN-SUFFIX,am.sb
-DOMAIN-SUFFIX,stream_pilipili.misakaf.org
 DOMAIN-SUFFIX,niceduck.me
 DOMAIN-SUFFIX,niceduck.lol
